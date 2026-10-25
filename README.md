@@ -77,10 +77,12 @@ La lógica principal de conexión con Puter.js y el uso de modelos de IA sigue e
 
 Esta versión está mantenida por:
 
-💼 [Eduard Pampalona Viladot](https://www.linkedin.com/in/eeduuu/)
+- 🌐 Web: [https://dupavi.es](https://dupavi.es)  
+- 💼 LinkedIn: [Eduard Pampalona Viladot](https://www.linkedin.com/in/eeduuu/)  
+- ▶️ YouTube: [@dupavi](https://www.youtube.com/@dupavi)
 
 <p align="left">
- <a href="https://www.linkedin.com/in/eeduuu/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn - Eduard Pampalona Viladot" /></a>
+  <a href="https://dupavi.es" target="_blank"><img src="https://img.shields.io/badge/DUPAVI.ES-f97316?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Web dupavi.es" /></a> &nbsp; <a href="https://www.linkedin.com/in/eeduuu/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn - Eduard Pampalona Viladot" /></a> &nbsp; <a href="https://www.youtube.com/@dupavi" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube - DUPAVI" /></a>
 </p>
 
 Si este repositorio te resulta útil, **puedes dejar una ⭐.**
